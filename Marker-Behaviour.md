@@ -1,9 +1,9 @@
 "Marker Behaviour" is a MonoBehaviour which contains all the functionality for a representation of a marker 
 in Unity.
 
-### Class Fields:
-
 ***
+
+### Class Fields:
 
 ```c#
 public struct MarkerPose
@@ -71,3 +71,11 @@ public Matrix4x4 GetMatrix()
 ***
 
 ### Class Functions:
+
+```c#
+ private Matrix4x4 CreateTransformationMatrix(double[,] k, double[] d, Mat grayMat = null);
+ private Matrix4x4 CreateTransformationMatrix(XRCameraIntrinsics cameraIntrinsics, Mat grayMat = null);
+```
+The first version of CreateTransformationMatrix is the one where you pass the camera matrix "k" and distortion coefficients "d" received after doing manual camera calibration.
+The second one [XRCameraIntrinsics](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@2.1/api/UnityEngine.XR.ARFoundation.ARCameraManager.html) is passed which is an AR-Foundation class and it contains all the calibration data needed without doing manual calibration.
+"grayMat" is the grayed version of the captured image and if its passed in then [CornerSubPix](https://docs.opencv.org/2.4/modules/imgproc/doc/feature_detection.html?highlight=cornersubpix#cornersubpix) algorithm will be applied which refines the detected corners.

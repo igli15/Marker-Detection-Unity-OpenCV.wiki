@@ -1,7 +1,7 @@
 # Overview
 ### [Home](Home)	 
 
- [Dependencies](ProjectDependencies)	
+ [Dependencies](Project-Dependencies)	
 
  [Set Up](Set-Up)	
 

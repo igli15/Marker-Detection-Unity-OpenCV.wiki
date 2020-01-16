@@ -5,8 +5,8 @@
 
  [Set Up](Set-Up)	
 
-# Test Design	
- [Interfaces](Interfaces)	
+# Core Classes	
+ [Marker Behaviour](Marker-Behaviour)	
 
  [XML specification](XML-specification)	
 

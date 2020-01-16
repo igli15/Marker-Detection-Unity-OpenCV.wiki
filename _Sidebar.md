@@ -6,5 +6,8 @@
  [Set Up](Set-Up)	
 
 # Core Classes	
- [Marker Behaviour](Marker-Behaviour)	
+
+ [AbstractMarkerDetector](AbstractMarkerDetector)	
+
+ [MarkerBehaviour](Marker-Behaviour)	
 

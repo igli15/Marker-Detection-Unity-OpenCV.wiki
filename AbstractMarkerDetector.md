@@ -54,6 +54,8 @@ public DetectionParameters detectionParamsStruct;
 
 ***
 
+These static events are thrown every time open cv detects a set of markers on the image. The array of the ids of the detected markers is passed too.
+
 ```c#
 public static event Action<int[]> OnMarkersDetected;
 public static event Action<int[]> OnMarkersLost;

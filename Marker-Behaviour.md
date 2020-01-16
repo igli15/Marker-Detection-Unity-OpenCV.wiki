@@ -79,3 +79,28 @@ public Matrix4x4 GetMatrix()
 The first version of CreateTransformationMatrix is the one where you pass the camera matrix "k" and distortion coefficients "d" received after doing manual camera calibration.
 The second one [XRCameraIntrinsics](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@2.1/api/UnityEngine.XR.ARFoundation.ARCameraManager.html) is passed which is an AR-Foundation class and it contains all the calibration data needed without doing manual calibration.
 "grayMat" is the grayed version of the captured image and if its passed in then [CornerSubPix](https://docs.opencv.org/2.4/modules/imgproc/doc/feature_detection.html?highlight=cornersubpix#cornersubpix) algorithm will be applied which refines the detected corners.
+
+***
+
+```c#
+private void UpdateMarkerPose(Matrix4x4 transformMatrix, Nullable<Vector3> additionalRotation = null);
+```
+Updates Marker pose data by transforming the "transform matrix" received from open cv.
+Additional rotation can be passed so that the whole world matrix is rotated accordingly, which is useful for AR-Foundation since there the camera view is on landscape mode and needs to be rotated properly.
+
+***
+
+```c#
+public void UpdateMarker(Point2f[] corners, double[,] k, double[] d,Mat grayMat = null, Nullable<Vector3> additionalRotation = null);
+public void UpdateMarker(Point2f[] corners,XRCameraIntrinsics cameraIntrinsics, Mat grayMat = null, Nullable<Vector3> additionalRotation = null);
+```
+Update Marker will create the transformation matrix and convert that to unity space. In the first version "corners" is the array received from open cv array of corners, k and d are manual calibration data and in the second version XRCameraIntrinsics from AR-Foundation are used instead.
+
+***
+
+```c#
+public void SetMarkerIdAndSize(int id, float meters);   
+public void SetWorldSize(float size);
+```
+* "SetMarkerIdAndSize" will set the id and meter size of the marker(in real life)
+* "SetWorldSize" will just set the meter size of the marker in real life

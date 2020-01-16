@@ -17,5 +17,5 @@
 
  OpenCV Specific Classes
  
-* [ARFoundationMarkerDetector](ARFoundationMarkerDetector)
+* [OpenCVMarkerDetector](OpenCVMarkerDetector)
 

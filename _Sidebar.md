@@ -9,5 +9,5 @@
 
  [AbstractMarkerDetector](AbstractMarkerDetector)	
 
- [MarkerBehaviour](Marker-Behaviour)	
+ [MarkerBehaviour](MarkerBehaviour)	
 

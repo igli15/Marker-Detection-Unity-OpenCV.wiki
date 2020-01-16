@@ -5,4 +5,4 @@ In the project there are 2 types of MarkerDetectors:
 
 1. [ARFoundationMarkerDetector](ARFoundationMarkerDetector)
 
-2. [OpenCvMarkerDetector](OpenCvMarkerDetector)                                       
+2. [OpenCVMarkerDetector](OpenCVMarkerDetector)                                       

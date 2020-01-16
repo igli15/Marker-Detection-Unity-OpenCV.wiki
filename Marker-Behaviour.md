@@ -1,0 +1,58 @@
+"Marker Behaviour" is a MonoBehaviour which contains all the functionality for a representation of a marker 
+in Unity.
+
+***
+
+```c#
+public struct MarkerPose
+    {
+        public Vector3 position;
+        public Quaternion rotation;
+        public Vector3 scale;
+    }
+
+private MarkerPose currentMarkerPose;
+
+public MarkerPose GetCurrentPose()
+    {
+        return currentMarkerPose;
+    }
+```
+
+"MarkerPose" is a struct which contains position, rotation and scale values for a marker. Once OpenCv has detected a marker the marker pose will be update accordingly.
+
+***
+
+
+```c#
+public struct MarkerData
+    {
+        public Point2f[] corners;
+        public Point2f[] rejectedImgPoints;
+    }
+
+private MarkerData currentMarkerData;
+```
+
+"MarkerData" is a struct which contains corner and rejected image point arrays. "Point2f" is same as "Vector2" class but it's the one used by OpenCv. "corners" array will contain the 4 points detected from open cv which make up our marker. "rejectedImgPoints" array contains all the points OpenCv though at first were part of the marker but it's algorithm decided they were not (can useful for debugging).
+
+***
+
+```c#
+[SerializeField] private float sizeInMeters = 1;
+[SerializeField] private int markerId;
+```
+
+* "sizeInMeters" should be set to the real life size of the marker (in meters).
+* "markerId" should be set to the id which this marker behaviour will represent. That id will be registered and 
+   when OpenCv will find a marker with that id it will update the data of this behaviour
+
+***
+```c#
+public UnityEvent OnMarkerDetected;
+public UnityEvent OnMarkerLost;
+```
+"OnMarkerDetected" and "OnMarkerLost" are unity events which are invoked when a marker is detected/lost.
+This are the event which can be used to spawn/reposition a GameObject on the marker.
+
+***

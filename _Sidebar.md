@@ -1,13 +1,13 @@
 # Overview
-### [Home](Home)	 
+* ### [Home](Home)	 
 
- [Dependencies](Project-Dependencies)	
+ * [Dependencies](Project-Dependencies)	
 
- [Set Up](Set-Up)	
+ * [Set Up](Set-Up)	
 
 # Core Classes	
 
- [AbstractMarkerDetector](AbstractMarkerDetector)	
+ * [AbstractMarkerDetector](AbstractMarkerDetector)	
 
- [MarkerBehaviour](MarkerBehaviour)	
+ * [MarkerBehaviour](MarkerBehaviour)	
 

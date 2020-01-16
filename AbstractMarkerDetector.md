@@ -17,6 +17,12 @@ In the project there are 2 types of MarkerDetectors:
 
 ### Class Fields:
 
+"DetectionParameters" struct is a struct which contains all open cv detection parameter values.
+
+The comments are the default value of the parameter.
+
+You can read about what each parameter does [here](https://docs.opencv.org/3.4/d1/dcd/structcv_1_1aruco_1_1DetectorParameters.html).
+
 ```c#
 [Serializable]
     public struct DetectionParameters
@@ -45,11 +51,6 @@ In the project there are 2 types of MarkerDetectors:
 
 public DetectionParameters detectionParamsStruct;
 ```
-"DetectionParameters" struct is a struct which contains all open cv detection parameter values.
-
-The comments are the default value of the parameter.
-
-You can read about what each parameter does [here](https://docs.opencv.org/3.4/d1/dcd/structcv_1_1aruco_1_1DetectorParameters.html).
 
 ***
 

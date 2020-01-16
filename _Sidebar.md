@@ -1,9 +1,9 @@
 # Overview
 ### [Home](Home)	 
 
- [Examples](Examples)	
+ [Dependencies](Dependencies)	
 
- [Features](Features)	
+ [Set Up](Set-Up)	
 
 # Test Design	
  [Interfaces](Interfaces)	

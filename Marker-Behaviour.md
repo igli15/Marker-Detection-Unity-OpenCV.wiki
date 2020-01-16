@@ -1,6 +1,8 @@
 "Marker Behaviour" is a MonoBehaviour which contains all the functionality for a representation of a marker 
 in Unity.
 
+### Class Fields:
+
 ***
 
 ```c#
@@ -56,3 +58,16 @@ public UnityEvent OnMarkerLost;
 This are the event which can be used to spawn/reposition a GameObject on the marker.
 
 ***
+```c#
+private Matrix4x4 currentTransformationMatrix;
+
+public Matrix4x4 GetMatrix()
+   {
+        return currentTransformationMatrix;
+   }
+```
+"currentTransformationMatrix" is the matrix which transforms the markers space from OpenCv camera Space to Unity World space. The pose of the marker is created from this matrix.
+
+***
+
+### Class Functions:

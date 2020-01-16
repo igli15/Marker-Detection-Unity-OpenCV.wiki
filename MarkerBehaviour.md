@@ -2,6 +2,7 @@
 
 "MarkerBehaviour" is a MonoBehaviour which contains all the functionality for a representation of a marker 
 in Unity.
+It also provides functionality to update the marker's pose (position/rotation/scale) from OpenCV coordinate system to Unity's coordinate system.
 
 ***
 

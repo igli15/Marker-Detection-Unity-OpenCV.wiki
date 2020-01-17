@@ -27,6 +27,8 @@ public bool drawMarkerOutlines = false;
 
 [CalibrationData](CalibrationData) is a scriptable object which contains all the data needed for calibration. When the manual calibration process is finished the CalibrationData values are assigned and then it is saved locally to the device.
 
+For this marker detector this has to be assigned in order for the marker detection to work.
+
 ```c#
 public CalibrationData calibrationData;
 ```

@@ -32,3 +32,25 @@ For this marker detector this has to be assigned in order for the marker detecti
 ```c#
 public CalibrationData calibrationData;
 ```
+
+***
+
+### Class Functions:
+
+"ProcessTexture" is where the texture is converted to Mat and then passed to OpenCV to be processed. 
+
+* input is the WebCameraTexture we get from unity.
+* output will be a Texture2D which is applied to a raw image and displayed to the user's screen. Check [WebCamera](WebCamera) class
+* TextureConversionParams is an OpenCv class which takes care for the modification of the texture like mirroring it in an axis.
+
+```c#
+private bool ProcessTexture(WebCamTexture input, ref Texture2D output,ARucoUnityHelper.TextureConversionParams textureParameters);
+```
+
+***
+
+Toggles Debug mode for this marker detector. If toggled on then the marker callback wont be thrown and the marker's borders will be drawn in the output texture.
+
+```c#
+public void ToggleDebugMode();
+```

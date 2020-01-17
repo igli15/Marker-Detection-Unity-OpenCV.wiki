@@ -65,7 +65,23 @@ If "showOpeCvTexture" is set to true then the AR-Foundation web cam image will b
 public bool showOpenCvTexture = false;
 public RawImage openCvTexture;
 ```
+
+***
+
+"PositionAndRotationTracker" is a MonoBehaviour which tracks the rotation and position change per frame. This component is attached to the AR camera in this case.
+
+```c#
+private PositionAndRotationTracker cameraPoseTracker;
+```
+
 ***
 
 ### Class Functions:
 
+The "OnCameraFrameReceived" is subscribed to ArCameraManager "frameReceived" event. 
+
+Here is where we obtain an texture from ARFoundation and then pass it to the marker detection thread so that it can be processed and checked for markers.
+
+```c#
+unsafe void OnCameraFrameReceived(ARCameraFrameEventArgs eventArgs);
+```

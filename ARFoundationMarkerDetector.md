@@ -49,7 +49,7 @@ private XRCameraIntrinsics cameraIntrinsics;
 
 ***
 
-"CalibrationData" is a scriptable object which contains all the data needed for calibration. When the manual calibration process is finished the CalibrationData values are assigned and then it is saved locally.
+[CalibrationData](CalibrationData) is a scriptable object which contains all the data needed for calibration. When the manual calibration process is finished the CalibrationData values are assigned and then it is saved locally to the device.
 
 If the "UseCustomCalibration" boolean is set to true then the CalibrationData (manual calibration) will be used otherwise the AR-Foundation provided data will be used.
 

@@ -15,3 +15,57 @@ public ARCameraManager cameraManager;
 ```
 ***
 
+The camera in the unity scene which represents the ARCamera.
+
+```c#
+public Camera arCamera;
+```
+
+***
+
+* "maxPositionChangePerFrame" is the maximum position change the AR camera can do in one frame, if its more than that, the marker detection algorithm wont run.
+
+* "maxRotationChangePerFrameDegrees" is the maximum rotation change the AR camera can do in one frame, if its more than that, the marker detection algorithm wont run.
+
+```c#
+public float maxPositionChangePerFrame = 0.5f;
+public float maxRotationChangePerFrameDegrees = 1.5f;
+```
+***
+
+The texture used to assign the raw pixel data we get from ARFoundation.
+```c#
+private Texture2D texture;
+```
+***
+
+[XRCameraIntrinsics](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@2.1/api/UnityEngine.XR.ARFoundation.ARCameraManager.html?q=XRCameraI) is an AR-Foundation class which provides FOV and principal point values for the physical camera of the device.
+
+This values are used to create the camera matrix used for algorithms so there is no need to do manual calibration anymore.
+
+```c#
+private XRCameraIntrinsics cameraIntrinsics;
+```
+
+***
+
+"CalibrationData" is a scriptable object which contains all the data needed for calibration. When the manual calibration process is finished the CalibrationData values are assigned and then it is saved locally.
+
+If the "UseCustomCalibration" boolean is set to true then the CalibrationData (manual calibration) will be used otherwise the AR-Foundation provided data will be used.
+
+```c#
+public bool UseCustomCalibration = false;
+public CalibrationData calibrationData;
+```
+***
+
+If "showOpeCvTexture" is set to true then the AR-Foundation web cam image will be streamed to the "openCvTexture". This is useful to see what data is streamed from the AR-Foundation Webcam to OpenCv algorithms.
+
+```c#
+public bool showOpenCvTexture = false;
+public RawImage openCvTexture;
+```
+***
+
+### Class Functions:
+

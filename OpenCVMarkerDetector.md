@@ -25,7 +25,7 @@ public bool drawMarkerOutlines = false;
 
 ***
 
-[CalibrationData](CalibrationData)
+[CalibrationData](CalibrationData) is a scriptable object which contains all the data needed for calibration. When the manual calibration process is finished the CalibrationData values are assigned and then it is saved locally to the device.
 
 ```c#
 public CalibrationData calibrationData;

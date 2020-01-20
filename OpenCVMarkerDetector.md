@@ -8,7 +8,7 @@ Make sure to read the [AbstractMarkerDetector](AbstractMarkerDetector) to unders
 
 ### Class Fields:
 
-"WebCamera"(WebCamera) is a class which wraps all the functionality needed to maintain Unity's "WebCamTexture".
+[WebCamera](WebCamera) is a class which wraps all the functionality needed to maintain Unity's "WebCamTexture".
 It provides "OnProcessTexture" event which this class subscribes too in order to process the newest WebCamTexture.
 
 ```c#

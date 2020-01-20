@@ -18,4 +18,5 @@
  OpenCV Specific Classes
  
 * [OpenCVMarkerDetector](OpenCVMarkerDetector)
+* [WebCamera](WebCamera)
 

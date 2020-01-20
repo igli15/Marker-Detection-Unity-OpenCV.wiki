@@ -12,6 +12,8 @@ The "Width" and "Height" input fields are to specify the web camera texture reso
 
 The "ToggleDebug" button toggles the mode of the marker detector. if turned on the markers outlines will be drawn on screen and the callback won't be thrown.
 
+The white square image is where the web camera view will be rendered. It will automatically scale to fit the device's screen resolution.
+
 <img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/OpenCVScene.png">
 
 ***
@@ -33,6 +35,6 @@ In the current scene "GameObject" is a plane and the Platform Markers are 4 mark
 
 ## The OpenCV Marker Detector
 
-This are the default OpenCVMarkerDetector values. If you want to know what each value does and how the MonoBehaviour check out: [OpenCVMarkerDetector](OpenCVMarkerDetector) .
+These are the default OpenCVMarkerDetector values. If you want to know what each value does and how the MonoBehaviour check out: [OpenCVMarkerDetector](OpenCVMarkerDetector) .
 
 <img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/OpenCvMarkerDetector.png" width="400" height="500">

@@ -8,6 +8,7 @@
 # Camera Calibration Classes
  
   [CalibrateCamera](CalibrateCamera)
+  [CalibrationData](CalibrationData)
 
 # Core Classes	
 

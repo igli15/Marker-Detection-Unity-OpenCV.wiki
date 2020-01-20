@@ -34,4 +34,5 @@
 * [OpenCVMarkerDetector](OpenCVMarkerDetector)
 * [OpenCVARCamera](OpenCVARCamera)
 * [WebCamera](WebCamera)
+* [WebCameraSettings](WebCameraSettings)
 

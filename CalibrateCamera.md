@@ -2,6 +2,8 @@
 
 "CalibrateCamera" is a MonoBehaviour which does the calibration of the physical web camera and populates the data of [CalibrationData](CalibrationData) scriptable object.
 
+You can read about OpenCV camera calibration [here](https://docs.opencv.org/2.4/doc/tutorials/calib3d/camera_calibration/camera_calibration.html#camera-calibration-with-opencv) .
+
 ***
 
 ### Class Fields:

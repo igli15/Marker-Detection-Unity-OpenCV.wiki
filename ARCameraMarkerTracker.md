@@ -1,3 +1,3 @@
 ### About:
 
-"ARCameraMarkerTracker" is a subclass of [AbstractCameraMarkerTracker](AbstractCameraMarkerTracker).
+"ARCameraMarkerTracker" is a subclass of [AbstractARCameraTracker](AbstractARCameraTracker).

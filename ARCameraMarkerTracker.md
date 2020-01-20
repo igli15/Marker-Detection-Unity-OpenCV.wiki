@@ -42,3 +42,40 @@ A list of markers which is populated and cleaned every frame.
 ```c#
 private List<MarkerBehaviour> markersCache = new List<MarkerBehaviour>();
 ```
+***
+
+### Class Functions:
+
+Moves the camera in the right pose. (position/rotation).
+
+```c#
+protected override void RepositionCamera()
+```
+
+***
+
+Calculates the matrix for the new pose of the camera.
+
+```c#
+private Matrix4x4 GetPoseMatrix(MarkerBehaviour marker)
+```
+***
+
+Get the target pose(position/rotation) that will be used to calculate the target pose matrix.
+```c#
+private Pose GetTargetPose(MarkerBehaviour marker)
+```
+***
+
+Makes sure to concentrate on the closest marker and checks for their directions if required.
+```c#
+protected override void ConcentrateOnTheClosestMarker(int[] markerIds)
+```
+
+***
+
+Sets the tracking target to null and stops the camera from updating its position and rotation.
+
+```c#
+protected override void StopUpdatingCameraPose(int[] ids)
+```

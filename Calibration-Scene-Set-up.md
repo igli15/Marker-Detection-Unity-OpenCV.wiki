@@ -37,4 +37,9 @@ You can read more about camera calibration with OpenCV [here.](https://docs.open
 
 ## The Scene Graph
 
-<img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/CalibrationSceneGraph.png" width="320" height="420">
+The important GameObjects in this scene graph are:
+* "WebCamSetting" prefab which contains the input fields for the width and height and the "ToggleDebug" button.
+* "Calibration" prefab Which contains all the objects needed to perform calibration of the webcamera like the [CameraCalibrator](CameraCalibrator). 
+
+
+<img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/CalibrationSceneGraph.png" width="320" height="380">

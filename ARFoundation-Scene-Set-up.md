@@ -28,6 +28,6 @@ In the current scene TestMarkerObject is a plane and the Platform Markers are 4 
 
 ## ARFoundation Marker Detector Component
 
-This are the default ARFoundationMarkerDetector values. If you want to know what each value does and how the MonoBehaviour check out: [ARFoundationMarkerDetector](ARFoundationMarkerDetector).
+These are the default ARFoundationMarkerDetector values. If you want to know what each value does and how the MonoBehaviour check out: [ARFoundationMarkerDetector](ARFoundationMarkerDetector).
 
 <img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/ARFoundationMarkerDetector.png" width="300" height="400">

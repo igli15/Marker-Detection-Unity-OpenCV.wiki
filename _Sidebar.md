@@ -5,7 +5,9 @@
 
  [Set Up](Set-Up)	
 
-# Camera Calibration
+# Camera Calibration Classes
+ 
+  [CalibrateCamera](CalibrateCamera)
 
 # Core Classes	
 

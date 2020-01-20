@@ -98,3 +98,42 @@ public static Action OnCalibrationReset;
 
 ### Class Functions:
 
+Starts the calibration thread.
+
+```c#
+public void StartCalibrateAsync();
+```
+
+***
+
+Will calibrate the physical camera and populate all the data of [CalibrationData](CalibrationData) class.
+
+```c#
+ private void Calibrate()
+```
+
+***
+
+Will capture the current rendered frame of the web cam texture and collect all the checkerboard pattern data needed and store them. The calibration process needs at least 5 images and for a really good calibration 20-30 images.
+
+```c#
+public void RegisterCurrentCalib();
+```
+***
+
+Functions which change the state of the calibration process.
+
+```c#
+public void CaptureFrame();
+public void StartCalibration();
+public void Reset();
+```
+
+***
+
+Stops the calibration process and cleans the collected data.
+
+```c#
+public void ResetCalibrationImmediate();
+```
+

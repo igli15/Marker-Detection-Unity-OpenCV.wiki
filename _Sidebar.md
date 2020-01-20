@@ -13,7 +13,11 @@
 
  [MarkerBehaviour](MarkerBehaviour)
 
- [PlaceOnMarker](PlaceOnMarker) 	
+ [PlaceOnMarker](PlaceOnMarker) 
+  
+ [AbstractARCameraTracker](AbstractARCameraTracker)
+
+ [ARCameraMarkerTracker](ARCameraMarkerTracker) 	
 
  ARFoundation Specific Classes
  

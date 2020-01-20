@@ -11,7 +11,9 @@
 
  [MarkerManager](MarkerManager)
 
- [MarkerBehaviour](MarkerBehaviour)	
+ [MarkerBehaviour](MarkerBehaviour)
+
+ [PlaceOnMarker](PlaceOnMarker) 	
 
  ARFoundation Specific Classes
  

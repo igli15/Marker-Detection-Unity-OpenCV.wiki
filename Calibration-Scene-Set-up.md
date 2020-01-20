@@ -22,7 +22,7 @@ You can read more about camera calibration with OpenCV [here.](https://docs.open
 
 * The bottom left input field is for the users to input the size in meters for the squares of the checkerboard pattern needed for the calibration.
 
-* The 5 buttons control the [CameraCalibrator:](CameraCalibrator)
+* The 5 buttons control the [CalibrateCamera:](CalibrateCamera)
   1. The "RestartCalibration" button will reset the calibration.
   2. The 'RegisterCalibFrame" button will capture the current frame and try to find the checkerboard pattern and 
      store its data.
@@ -39,7 +39,15 @@ You can read more about camera calibration with OpenCV [here.](https://docs.open
 
 The important GameObjects in this scene graph are:
 * "WebCamSetting" prefab which contains the input fields for the width and height and the "ToggleDebug" button.
-* "Calibration" prefab Which contains all the objects needed to perform calibration of the webcamera like the [CameraCalibrator](CameraCalibrator). 
+* "Calibration" prefab Which contains all the objects needed to perform calibration of the WebCamera, like the [CalibrateCamera](CalibrateCamera) and all the buttons which control the calibration process. 
 
 
 <img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/CalibrationSceneGraph.png" width="320" height="380">
+
+***
+
+## Calibrate Camera Component
+
+These are the default Camera Calibration values. If you want to know what each value does and how the MonoBehaviour check out: [CalibrateCamera.](CalibrateCamera)
+
+<img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/CalibrationComponents.png" width="400" height="500">

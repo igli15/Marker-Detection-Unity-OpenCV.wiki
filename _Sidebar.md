@@ -8,7 +8,7 @@
 # Core Classes	
 
  [AbstractMarkerDetector](AbstractMarkerDetector)
-
+ [MarkerManager](MarkerManager)
  [MarkerBehaviour](MarkerBehaviour)	
 
  ARFoundation Specific Classes

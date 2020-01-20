@@ -1,6 +1,6 @@
 ### About:
 
-"WebCameraSettings" is a ScriptableObject which contains the settings for the web camera used by open cv.
+"WebCameraSettings" is a ScriptableObject which contains the settings for the web camera used by OpenCV.
 
 ***
 

@@ -50,3 +50,41 @@ private RectTransform imgRectTransform;
 
  public event OnProcessTextureDelegate OnProcessTexture;
 ```
+
+***
+
+"OnTextureResolutionChanged" event will be called every time the resolution of the camera texture is changed.
+```c#
+public delegate void OnTextureResolutionChangedDelegate(int newWidth, int newHeight);
+public event OnTextureResolutionChangedDelegate OnTextureResolutionChanged;
+```
+***
+
+### Class Functions:
+
+"SetUpPhysicalCamera" will check for physical cameras and create the WebCamTexture with the provided settings.
+"deviceIndex" is the index of the web camera.
+
+```c#
+public void SetUpPhysicalCamera(int deviceIndex);
+```
+***
+
+Assigns a new resolution to the camera texture.
+```c#
+public void AssignNewCameraTextureResolution(int requestedWidth, int requestedHeight, bool play = true);
+```
+***
+
+This function will the apply the WebCamTexture data to the raw image and adjust its size.
+```c#
+ private void RenderFrame();
+```
+***
+
+This will apply the OpenCV TextureConversionParameters parameters.
+
+```c#
+private void ReadTextureConversionParameters();
+```
+

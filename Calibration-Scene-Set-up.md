@@ -32,3 +32,9 @@ You can read more about camera calibration with OpenCV [here.](https://docs.open
 
 
 <img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/CalibrationScene.png">
+
+***
+
+## The Scene Graph
+
+<img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/CalibrationSceneGraph.png" width="320" height="420">

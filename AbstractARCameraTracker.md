@@ -13,7 +13,7 @@ protected bool shouldReposition = false;
 
 ### Class Functions:
 
-Virtual functions that are meant to be override. Check [ARCameraTracker](ARCameraTracker) as an example.
+Virtual functions that are meant to be override. Check [ARCameraMarkerTracker](ARCameraMarkerTracker) as an example.
 ```c#
 protected virtual void RepositionCamera();
 protected virtual void ConcentrateOnTheClosestMarker(int[] markerIds);

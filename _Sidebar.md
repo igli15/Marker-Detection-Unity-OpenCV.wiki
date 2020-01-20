@@ -5,11 +5,11 @@
 
 # Set Up
   
-[ARFoundation Scene Setup](ARFoundation-Scene-Setup)
+[ARFoundation Scene Set up](ARFoundation-Scene-Set-up)
 
-[OpenCV Scene Setup](OpenCV-Scene-Setup)
+[OpenCV Scene Set up](OpenCV-Scene-Set-up)
 
-[Calibration Scene Setup](Calibration-Scene-Setup)
+[Calibration Scene Set up](Calibration-Scene-Set-up)
 	
 # Camera Calibration Classes
  

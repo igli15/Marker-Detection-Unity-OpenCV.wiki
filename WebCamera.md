@@ -15,7 +15,7 @@ public GameObject imageGameObject;
 
 ***
 
-[WebCameraSettings] is a ScriptableObject which contains the initial settings of the web camera.
+[WebCameraSettings](WebCameraSettings) is a ScriptableObject which contains the initial settings of the web camera.
 
 ```c#
 public WebCameraSettings webCamSettings;

@@ -70,3 +70,31 @@ A list of list of all obj corner points found per square of the checkerboard. Th
 private List<List<Point2f>> cornerPoints = new List<List<Point2f>>();
 private List<List<Point3f>> objPoints = new List<List<Point3f>>();
 ```
+***
+
+The thread on which the calibration will run on.
+
+```c#
+private Thread calibrationThread = null;
+```
+***
+
+Booleans that keep track of which stage the calibration process is on.
+```c#
+private bool reset = false;
+private bool captureFrame = false;
+private bool calibrate = false;
+```
+***
+
+Events That are thrown for each stage of the calibration.
+
+```c#
+public static Action<CalibrationData> OnCalibrationFinished;
+public static Action OnCalibrationStarted;
+public static Action OnCalibrationReset;
+```
+***
+
+### Class Functions:
+

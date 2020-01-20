@@ -29,7 +29,7 @@ Returns the marker's distance from the camera.
 
 ***
 
-Subscribed to [AbstractMarkerDetector](AbstractMarkerDetector) OnMarkersFound/OnMarkersLost events.
+Subscribed to [AbstractMarkerDetector](AbstractMarkerDetector) OnMarkersDetected/OnMarkersLost events.
 
 ```c#
 protected virtual void UpdateCameraPose(int[] ids);

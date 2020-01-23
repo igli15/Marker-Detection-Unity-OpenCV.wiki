@@ -59,7 +59,7 @@ public CalibrationData calibrationData;
 ```
 ***
 
-If "showOpeCvTexture" is set to true then the AR-Foundation web cam image will be streamed to the "openCvTexture". This is useful to see what data is streamed from the AR-Foundation Webcam to OpenCv algorithms.
+If "showOpenCvTexture" is set to true then the AR-Foundation web cam image will be streamed to the "openCvTexture". This is useful to see what data is streamed from the AR-Foundation Webcam to OpenCv algorithms.
 
 ```c#
 public bool showOpenCvTexture = false;

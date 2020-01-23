@@ -28,7 +28,8 @@ public MarkerPose GetCurrentPose()
 
 ***
 
-"MarkerData" is a struct which contains corner and rejected image point arrays. [Point2f](https://docs.opencv.org/3.4/db/d4e/classcv_1_1Point__.html) is same as "Vector2" class but it's the one used by OpenCv. "corners" array will contain the 4 points detected from open cv which make up our marker. "rejectedImgPoints" array contains all the points OpenCv though at first were part of the marker but it's algorithm decided they were not can useful for debugging (NOTE: "rejectedImgPoints" is not used in this version).
+"MarkerData" is a struct which contains corner and rejected image point arrays. [Point2f](https://docs.opencv.org/3.4/db/d4e/classcv_1_1Point__.html) is same as "Vector2" class but it's the one used by OpenCv. "corners" array will contain the 4 points detected from open cv which make up our marker. "rejectedImgPoints" array contains all the points OpenCv thought were part of the marker but it's algorithm decided they were not.
+Can useful for debugging (NOTE: "rejectedImgPoints" is not used in this version).
 
 ```c#
 public struct MarkerData

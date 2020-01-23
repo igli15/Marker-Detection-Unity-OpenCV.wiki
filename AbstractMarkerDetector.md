@@ -127,7 +127,7 @@ These are all the thread related properties.
 
 * "detectMarkersThread" is a c# Thread which is started on Init and keeps waiting for a new image to process.
 * "updateThread" is a flag which pauses/continues the update of the thread.
-* "threadCounter" is incremented when an image is provided by the main thread and changed back when the image processing by the thread is done. The int is changed by using the [Interlocked](https://docs.microsoft.com/en-us/dotnet/api/system.threading.interlocked?view=netframework-4.8) c# class. This is not the number of threads. Its is a counter which maintains what state the marker detection process is on.
+* "threadCounter" is incremented when an image is provided by the main thread and changed back when the image processing by the thread is done. The int is changed by using the [Interlocked](https://docs.microsoft.com/en-us/dotnet/api/system.threading.interlocked?view=netframework-4.8) c# class. This is not the number of threads. It is a counter which maintains what state the marker detection process is on.
 
 ```c#
 private Thread detectMarkersThread;

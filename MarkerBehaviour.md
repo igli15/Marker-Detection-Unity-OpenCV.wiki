@@ -42,7 +42,7 @@ private MarkerData currentMarkerData;
 ```
 ***
 
-* "sizeInMeters" should be set to the real life size of the marker (in meters).
+* "sizeInMeters" should be set to the real life size of the marker (in meters). This means the size of the actual marker image not the paper, starting from each black border.
 * "markerId" should be set to the id which this marker behaviour will represent. That id will be registered and 
    when OpenCv will find a marker with that id it will update the data of this behaviour
 

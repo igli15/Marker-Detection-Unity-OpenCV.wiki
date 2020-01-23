@@ -69,7 +69,7 @@ public PredefinedDictionaryName markerDictionaryType;
 ```
 ***
 
-This boolean flag will determine if openCV will apply corner refinement algorithm when detection markers.
+This boolean flag will determine if openCV will apply corner refinement algorithm when detecting markers.
 When it is set to true the marker detection quality will increase however complexity of the algorithm will increase too.
 
 ```c#

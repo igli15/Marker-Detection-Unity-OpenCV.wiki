@@ -92,7 +92,7 @@ public float markerDetectorPauseTime = 0;
 ***
 
 The [Mat](https://docs.opencv.org/3.4/d3/d63/classcv_1_1Mat.html) an OpenCV n-dimensional array class. In this case they are used to hold the raw pixel data for our web cam image. The "grayedImg" will hold the pixel data for the grayed version of the original img. "img" is the main image taken from the web cam texture and the "imgBuffer" is a buffer that is filled to let the marker detection know that there is a new image to process and work on that one until it's finished.
-An important thing to keep in mind about "Mat" class is that if its data is changed the Mat must be disposed first otherwise the data are not cleared natively and it will result in memory leaks.
+An important thing to keep in mind about "Mat" class is that if its data is changed the Mat must be disposed first otherwise the data are not cleared natively and it will result in memory leaks. The image is grayed for both ARFoundation and OpenCv marker detectors.
 
 ```c#
 protected Mat grayedImg = new Mat();

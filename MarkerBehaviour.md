@@ -54,7 +54,7 @@ private MarkerData currentMarkerData;
 ***
 
 "OnMarkerDetected" and "OnMarkerLost" are unity events which are invoked when a marker is detected/lost.
-This are the event which can be used to spawn/reposition a GameObject on the marker.
+These are the event which can be used to spawn/reposition a GameObject on the marker.
 
 ```c#
 public UnityEvent OnMarkerDetected;

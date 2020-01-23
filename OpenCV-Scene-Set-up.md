@@ -35,6 +35,6 @@ In the current scene "GameObject" is a plane and the Platform Markers are 4 mark
 
 ## The OpenCV Marker Detector
 
-These are the default OpenCVMarkerDetector values. If you want to know what each value does and how the MonoBehaviour check out: [OpenCVMarkerDetector](OpenCVMarkerDetector) .
+These are the default OpenCVMarkerDetector values. If you want to know what each value does and how the MonoBehaviour works check out: [OpenCVMarkerDetector](OpenCVMarkerDetector) .
 
 <img src="https://github.com/igli15/Marker-Detection-Unity-OpenCV/blob/master/New%20Unity%20Project/Assets/DocumentationScreenshots/OpenCvMarkerDetector.png" width="400" height="500">

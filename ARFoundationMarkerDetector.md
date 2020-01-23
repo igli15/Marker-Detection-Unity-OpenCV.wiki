@@ -23,7 +23,7 @@ public Camera arCamera;
 
 ***
 
-* "maxPositionChangePerFrame" is the maximum position change the AR camera can do in one frame, if its more than that, the marker detection algorithm wont run.
+* "maxPositionChangePerFrame" is the maximum position change (in Unity's units) the AR camera can do in one frame, if its more than that, the marker detection algorithm wont run.
 
 * "maxRotationChangePerFrameDegrees" is the maximum rotation change the AR camera can do in one frame, if its more than that, the marker detection algorithm wont run.
 

@@ -21,7 +21,7 @@ public Camera arCamera;
 ```
 ***
 
-These are the angles which are used to check if the marker object flipped upside down if there was a bad pose estimation. If it would be flipped then we wont track the marker.
+These are the angles which are used to check if the marker object flipped upside down if there was a bad pose estimation. If it would be flipped then we wont track the marker. The flipping happens when you are far away from the marker and open cv can't decide the right orientation. The default values works for makers laying flat on the ground and the camera looking down on it.
 
 ```c#
 public float maxAngle = 100;
